@@ -18,9 +18,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Gabriel Nuñez — Backend Developer",
+  title: "Gabriel Nuñez — Full Stack Developer",
   description:
-    "Backend developer focused on Java and Spring Boot, with Django, Express and Ruby experience. Currently learning Data Engineering with Python, pandas, Conda and Jupyter. Based in Arequipa, Perú.",
+    "Full stack developer focused on Java and Spring Boot, with Django, Express, NestJS, React, Next.js and Angular experience. Currently learning Data Engineering with Python, pandas, Conda and Jupyter. Based in Arequipa, Perú.",
 };
 
 // Dark-only site: tint the mobile browser bar and native controls to match.
