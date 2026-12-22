@@ -132,15 +132,15 @@ const en: Dictionary = {
   profile: {
     name: "Gabriel Nuñez Arenas",
     shortName: "Gabriel Nuñez",
-    role: "Backend Developer",
+    role: "Full Stack Developer",
     location: "Arequipa, Perú",
     email: "gabriel.nunez.arenas@gmail.com",
-    summary: "Backend developer with a growing interest in data. I like understanding how things work, solving problems with others, and sharing what I learn.",
+    summary: "Full stack developer with a focus on backend and a growing interest in data. I like understanding how things work, solving problems with others, and sharing what I learn.",
     bio: [
-      "I’m Gabriel, a backend developer from Arequipa, Perú. I work mainly with Java and Spring Boot, and also build with Django, Express and Ruby. My full-stack experience also helps me understand how those services are used in a real application.",
-      "Backend development is my main focus today. Alongside that work, I’m learning Data Engineering: exploring and cleaning data with Python and pandas, using Jupyter and Conda. It’s a transition I’m building on top of my experience with SQL and APIs.",
+      "I’m Gabriel, a full stack developer from Arequipa, Perú. On the backend I work mainly with Java and Spring Boot, and also with Django, Express, NestJS and Ruby. On the frontend I build with React, Next.js and Angular, so I can take an application from the database to the interface.",
+      "Backend is where I go deepest. Alongside that work, I’m learning Data Engineering: exploring and cleaning data with Python and pandas, using Jupyter and Conda. It’s a transition I’m building on top of my experience with SQL and APIs.",
     ],
-    currently: "Backend development · learning Data Engineering",
+    currently: "Full stack development · learning Data Engineering",
     community: "Organizer @ GDG Arequipa",
   },
   nav: {
@@ -224,12 +224,12 @@ const en: Dictionary = {
     kicker: "04 — Contact",
     title: "Let’s build something together.",
     blurb:
-      "Have a project in mind, a backend to build or a problem to solve? Tell me a little about it.",
+      "Have a project in mind, an application to build or a problem to solve? Tell me a little about it.",
   },
   footer: {
     message: "Let’s build something together.",
     version: "Portfolio v3.0.0",
-    updated: "Last updated — October 2026",
+    updated: "Last updated — December 2026",
   },
   workPage: {
     kicker: "Work — Index",
@@ -299,17 +299,35 @@ const en: Dictionary = {
     {
       company: "AM Digital",
       role: "AI & Full Stack Developer",
-      period: "May 2026 — Jul 2026",
+      period: "May 2026 — Aug 2026",
       location: "Arequipa, Perú",
       summary:
         "Software development and digital marketing agency building custom applications for diverse clients.",
       highlights: [
-        "Architected and deployed production-ready WhatsApp bots integrated with clients’ CRMs, automating 100% of the appointment scheduling lifecycle.",
-        "Leveraged agentic development workflows (Claude Code) to accelerate delivery of complex features while maintaining code quality.",
-        "Built scalable backend services with NestJS and high-performance web interfaces with Next.js.",
-        "Containerized applications with Docker and managed deployments on cloud VPS environments.",
+        "Built AI-powered WhatsApp bots for 4 companies, using OpenAI’s GPT-4.1 mini instead of scripted replies to handle customer service and appointment booking.",
+        "Developed the CRM connected to the bots: a Kanban board that follows each contact through the sales process, and a calendar with the appointments booked by the bot.",
+        "Worked across the stack depending on the project: Django, Java and NestJS on the backend, Next.js and Angular on the frontend.",
+        "Set up CI/CD pipelines that run tests before the code is published, and deployed from GitHub to a VPS with Docker.",
+        "Presented demos to clients, in person and over Google Meet, and led the sales: all 4 closed.",
+        "Worked with an AI agent workflow using Claude Code and skills.",
       ],
-      stack: ["NestJS", "Next.js", "Docker", "VPS", "Claude Code"],
+      stack: ["GPT-4.1 mini", "NestJS", "Django", "Java", "Next.js", "Angular", "Docker", "CI/CD", "VPS", "Claude Code"],
+    },
+    {
+      company: "MetalOps",
+      role: "Full Stack Developer · Freelance",
+      period: "Sep 2025 — Apr 2026",
+      location: "Arequipa, Perú",
+      summary:
+        "Work-order management for a metalworking company in Arequipa, built as a team on a microservices architecture.",
+      highlights: [
+        "Built the backend for orders, tasks, machines, services and notifications with Django and PostgreSQL.",
+        "Built the frontend with Next.js and TypeScript.",
+        "Implemented the production flow: each order moves through flattening, laser engraving and painting, and every area marks its own task as done.",
+        "Scheduled tasks around machine availability to give each order a delivery date, and notified the customer when it was finished.",
+        "Collaborated on the Spring Boot authentication microservice and integrated it with the system by validating its JWT tokens in Django.",
+      ],
+      stack: ["Django", "Spring Boot", "PostgreSQL", "Next.js", "TypeScript", "Microservices"],
     },
     {
       company: "Ecytel S.A.C.",
@@ -317,11 +335,11 @@ const en: Dictionary = {
       period: "Feb 2026 — Mar 2026",
       location: "Arequipa, Perú",
       summary:
-        "OHS management platform: training, assessments, compliance tracking and safety documentation for telecom crews.",
+        "Internal occupational health and safety platform for the employees of a telecom company: safety guides and tutorials they have to complete, assessments, compliance tracking and documents.",
       highlights: [
         "Built and deployed the complete backend — Node.js, Express and Prisma over PostgreSQL — with a layered architecture and 40+ REST endpoints.",
         "Implemented JWT authentication with differentiated roles, authorization middleware and bcrypt password management.",
-        "Integrated Google Drive API for document storage and Resend for email notifications, optimizing infrastructure costs.",
+        "Integrated Google Drive API for document storage and Resend for email notifications.",
         "Developed an examination system with automatic validation, temporary lockouts and random question generation.",
       ],
       stack: ["Node.js", "Express", "Prisma", "PostgreSQL", "Next.js"],
@@ -354,28 +372,14 @@ const en: Dictionary = {
       ],
       stack: ["Vue.js", "Express", "REST API"],
     },
-    {
-      company: "Dellior",
-      role: "Freelance Web Developer",
-      period: "Jul 2023 — Sep 2023",
-      location: "Arequipa, Perú",
-      summary:
-        "E-commerce web application for a bakery, featuring a complete product catalog with prices and details.",
-      highlights: [
-        "Built an intuitive, accessible web application with React and Tailwind using responsive design.",
-        "Established the company’s online presence, increasing visibility and attracting new clients.",
-        "Boosted sales by highlighting special online-only offers for digital customers.",
-      ],
-      stack: ["React", "Tailwind CSS"],
-    },
   ],
   projects: [
     {
       name: "MetalOps",
-      group: "personal",
-      context: "Work-order management",
+      group: "client",
+      context: "Metalworking company · 2025–2026",
       description:
-        "Web application for managing and executing work orders in a metalworking company — traceability, operational efficiency and workflow organization.",
+        "Work-order management for a metalworking company. Each order moves through flattening, laser engraving and painting, and tasks are scheduled around machine availability to give the customer a delivery date.",
       stack: [
         "Next.js",
         "TypeScript",
@@ -396,6 +400,15 @@ const en: Dictionary = {
       // Add this project’s own image or video when available.
     },
     {
+      name: "Helpy",
+      group: "personal",
+      context: "Student project platform · MVP, on hold",
+      description:
+        "Platform where Tecsup students post a project idea and the profiles they need, others apply, and the author reviews and accepts them. I built most of it, from the frontend to the microservices.",
+      stack: ["Next.js", "Express", "Spring Boot", "Microservices"],
+      // Add this project’s own image or video when available.
+    },
+    {
       name: "BingoGDG",
       group: "community",
       context: "GDG Arequipa · Community app",
@@ -410,8 +423,8 @@ const en: Dictionary = {
       group: "client",
       context: "AM Digital · 2026",
       description:
-        "WhatsApp bots integrated with CRM systems to automate customer service and appointment scheduling.",
-      stack: ["NestJS", "Next.js", "Docker", "VPS"],
+        "AI-powered WhatsApp bots for customer service and appointment booking, built for 4 companies with OpenAI’s GPT-4.1 mini. They connect to a CRM with a Kanban board to follow each lead and a calendar with the booked appointments.",
+      stack: ["GPT-4.1 mini", "NestJS", "Next.js", "Docker", "VPS"],
       video: "/WhatsAppCRM/preview.mp4",
       featured: true,
     },
@@ -420,7 +433,7 @@ const en: Dictionary = {
       group: "client",
       context: "Ecytel S.A.C. · 2026",
       description:
-        "Occupational Health & Safety platform — training, assessments with automatic validation, compliance tracking and safety documentation.",
+        "Internal platform where a telecom company’s employees follow safety guides and tutorials and take assessments that are graded automatically. It also covers compliance tracking and safety documents.",
       stack: ["Node.js", "Express", "Prisma", "PostgreSQL", "Next.js"],
       // Add this project’s own image or video when available.
     },
@@ -440,15 +453,6 @@ const en: Dictionary = {
       description:
         "Patient management platform with a logistics module for equipment purchasing.",
       stack: ["Vue.js", "Express"],
-      // Add this project’s own image or video when available.
-    },
-    {
-      name: "Dellior",
-      group: "client",
-      context: "Bakery e-commerce · 2023",
-      description:
-        "E-commerce with a complete product catalog, prices and details — built to establish the bakery’s online presence.",
-      stack: ["React", "Tailwind CSS"],
       // Add this project’s own image or video when available.
     },
   ],
@@ -485,15 +489,15 @@ const es: Dictionary = {
   profile: {
     name: "Gabriel Nuñez Arenas",
     shortName: "Gabriel Nuñez",
-    role: "Desarrollador Backend",
+    role: "Desarrollador Full Stack",
     location: "Arequipa, Perú",
     email: "gabriel.nunez.arenas@gmail.com",
-    summary: "Desarrollador backend con un interés creciente por los datos. Me gusta entender cómo funcionan las cosas, resolver problemas en equipo y compartir lo que aprendo.",
+    summary: "Desarrollador full stack con foco en backend y un interés creciente por los datos. Me gusta entender cómo funcionan las cosas, resolver problemas en equipo y compartir lo que aprendo.",
     bio: [
-      "Soy Gabriel, desarrollador backend de Arequipa, Perú. Trabajo principalmente con Java y Spring Boot, y también desarrollo con Django, Express y Ruby. Mi experiencia full stack me ayuda a entender cómo se usan esos servicios en una aplicación real.",
-      "Hoy mi foco principal es el backend. En paralelo estoy aprendiendo Data Engineering: exploro y limpio datos con Python y pandas, usando Jupyter y Conda. Es una transición que estoy construyendo a partir de mi experiencia con SQL y APIs.",
+      "Soy Gabriel, desarrollador full stack de Arequipa, Perú. En el backend trabajo principalmente con Java y Spring Boot, y también con Django, Express, NestJS y Ruby. En el frontend uso React, Next.js y Angular, así que puedo llevar una aplicación desde la base de datos hasta la interfaz.",
+      "El backend es donde más profundizo. En paralelo estoy aprendiendo Data Engineering: exploro y limpio datos con Python y pandas, usando Jupyter y Conda. Es una transición que estoy construyendo a partir de mi experiencia con SQL y APIs.",
     ],
-    currently: "Desarrollo backend · aprendiendo Data Engineering",
+    currently: "Desarrollo full stack · aprendiendo Data Engineering",
     community: "Organizador @ GDG Arequipa",
   },
   nav: {
@@ -577,12 +581,12 @@ const es: Dictionary = {
     kicker: "04 — Contacto",
     title: "Construyamos algo juntos.",
     blurb:
-      "¿Tienes un proyecto en mente, un backend por construir o un problema por resolver? Cuéntame un poco.",
+      "¿Tienes un proyecto en mente, una aplicación por construir o un problema por resolver? Cuéntame un poco.",
   },
   footer: {
     message: "Construyamos algo juntos.",
     version: "Portfolio v3.0.0",
-    updated: "Última actualización — Octubre 2026",
+    updated: "Última actualización — Diciembre 2026",
   },
   workPage: {
     kicker: "Proyectos — Índice",
@@ -652,17 +656,35 @@ const es: Dictionary = {
     {
       company: "AM Digital",
       role: "Desarrollador AI & Full Stack",
-      period: "May 2026 — Jul 2026",
+      period: "May 2026 — Ago 2026",
       location: "Arequipa, Perú",
       summary:
         "Agencia de desarrollo de software y marketing digital que construye aplicaciones a medida para diversos clientes.",
       highlights: [
-        "Diseñé y desplegué bots de WhatsApp listos para producción, integrados con los CRM de los clientes, automatizando el 100% del ciclo de agendamiento de citas.",
-        "Apliqué flujos de desarrollo agéntico (Claude Code) para acelerar la entrega de funcionalidades complejas manteniendo la calidad del código.",
-        "Construí servicios backend escalables con NestJS e interfaces web de alto rendimiento con Next.js.",
-        "Empaqueté aplicaciones en contenedores Docker y gestioné despliegues en entornos VPS en la nube.",
+        "Desarrollé bots de WhatsApp con IA para 4 empresas: usan GPT-4.1 mini de OpenAI, no respuestas programadas, para atender clientes y agendar citas.",
+        "Desarrollé el CRM conectado a los bots: un tablero Kanban que sigue a cada contacto durante la venta y un calendario con las citas agendadas por el bot.",
+        "Trabajé en todo el stack según el proyecto: Django, Java y NestJS en el backend, Next.js y Angular en el frontend.",
+        "Configuré pipelines de CI/CD que ejecutan pruebas antes de publicar el código, y desplegué desde GitHub a una VPS con Docker.",
+        "Presenté demos a los clientes, en persona y por Google Meet, y me encargué de la venta: las 4 se cerraron.",
+        "Trabajé con un flujo de agentes de IA usando Claude Code y skills.",
       ],
-      stack: ["NestJS", "Next.js", "Docker", "VPS", "Claude Code"],
+      stack: ["GPT-4.1 mini", "NestJS", "Django", "Java", "Next.js", "Angular", "Docker", "CI/CD", "VPS", "Claude Code"],
+    },
+    {
+      company: "MetalOps",
+      role: "Desarrollador Full Stack · Freelance",
+      period: "Sep 2025 — Abr 2026",
+      location: "Arequipa, Perú",
+      summary:
+        "Gestión de órdenes de trabajo para una empresa metalmecánica de Arequipa, desarrollada en equipo con arquitectura de microservicios.",
+      highlights: [
+        "Desarrollé el backend de órdenes, tareas, máquinas, servicios y notificaciones con Django y PostgreSQL.",
+        "Desarrollé el frontend con Next.js y TypeScript.",
+        "Implementé el flujo de producción: cada orden pasa por aplanado, grabado láser y pintado, y cada zona marca su tarea como terminada.",
+        "Programé las tareas según la disponibilidad de las máquinas para dar una fecha de entrega, con aviso al cliente al terminar.",
+        "Colaboré en el microservicio de autenticación en Spring Boot y lo integré con el sistema, validando sus tokens JWT en Django.",
+      ],
+      stack: ["Django", "Spring Boot", "PostgreSQL", "Next.js", "TypeScript", "Microservicios"],
     },
     {
       company: "Ecytel S.A.C.",
@@ -670,11 +692,11 @@ const es: Dictionary = {
       period: "Feb 2026 — Mar 2026",
       location: "Arequipa, Perú",
       summary:
-        "Plataforma de gestión SST: capacitaciones, evaluaciones, seguimiento de cumplimiento y documentación de seguridad para cuadrillas de telecomunicaciones.",
+        "Plataforma interna de Seguridad y Salud en el Trabajo para los empleados de una empresa de telecomunicaciones: guías y tutoriales de seguridad que deben completar, evaluaciones, seguimiento de cumplimiento y documentos.",
       highlights: [
         "Construí y desplegué el backend completo — Node.js, Express y Prisma sobre PostgreSQL — con arquitectura en capas y más de 40 endpoints REST.",
         "Implementé autenticación JWT con roles diferenciados, middleware de autorización y manejo de contraseñas con bcrypt.",
-        "Integré la API de Google Drive para almacenamiento de documentos y Resend para notificaciones por correo, optimizando costos de infraestructura.",
+        "Integré la API de Google Drive para almacenamiento de documentos y Resend para notificaciones por correo.",
         "Desarrollé un sistema de exámenes con validación automática, bloqueos temporales y generación aleatoria de preguntas.",
       ],
       stack: ["Node.js", "Express", "Prisma", "PostgreSQL", "Next.js"],
@@ -707,28 +729,14 @@ const es: Dictionary = {
       ],
       stack: ["Vue.js", "Express", "REST API"],
     },
-    {
-      company: "Dellior",
-      role: "Desarrollador Web Freelance",
-      period: "Jul 2023 — Sep 2023",
-      location: "Arequipa, Perú",
-      summary:
-        "E-commerce para una panadería, con catálogo completo de productos, precios y detalles.",
-      highlights: [
-        "Construí una aplicación web intuitiva y accesible con React y Tailwind usando diseño responsive.",
-        "Establecí la presencia online de la empresa, aumentando su visibilidad y atrayendo nuevos clientes.",
-        "Impulsé las ventas destacando ofertas exclusivas online para clientes digitales.",
-      ],
-      stack: ["React", "Tailwind CSS"],
-    },
   ],
   projects: [
     {
       name: "MetalOps",
-      group: "personal",
-      context: "Gestión de órdenes de trabajo",
+      group: "client",
+      context: "Empresa metalmecánica · 2025–2026",
       description:
-        "Aplicación web para gestionar y ejecutar órdenes de trabajo en una empresa metalmecánica — trazabilidad, eficiencia operativa y organización del flujo de trabajo.",
+        "Gestión de órdenes de trabajo para una empresa metalmecánica. Cada orden pasa por aplanado, grabado láser y pintado, y las tareas se programan según la disponibilidad de las máquinas para dar una fecha de entrega al cliente.",
       stack: [
         "Next.js",
         "TypeScript",
@@ -749,6 +757,15 @@ const es: Dictionary = {
       // Add this project’s own image or video when available.
     },
     {
+      name: "Helpy",
+      group: "personal",
+      context: "Plataforma de proyectos estudiantiles · MVP en pausa",
+      description:
+        "Plataforma donde estudiantes de Tecsup publican una idea de proyecto y los perfiles que buscan, otros postulan, y el autor los revisa y acepta. Desarrollé la mayor parte, desde el frontend hasta los microservicios.",
+      stack: ["Next.js", "Express", "Spring Boot", "Microservicios"],
+      // Add this project’s own image or video when available.
+    },
+    {
       name: "BingoGDG",
       group: "community",
       context: "GDG Arequipa · App de comunidad",
@@ -763,8 +780,8 @@ const es: Dictionary = {
       group: "client",
       context: "AM Digital · 2026",
       description:
-        "Bots de WhatsApp integrados con CRM para automatizar la atención al cliente y el agendamiento de citas.",
-      stack: ["NestJS", "Next.js", "Docker", "VPS"],
+        "Bots de WhatsApp con IA para atención al cliente y agendamiento de citas, desarrollados para 4 empresas con GPT-4.1 mini de OpenAI. Se conectan a un CRM con un tablero Kanban para seguir a cada cliente potencial y un calendario con las citas agendadas.",
+      stack: ["GPT-4.1 mini", "NestJS", "Next.js", "Docker", "VPS"],
       video: "/WhatsAppCRM/preview.mp4",
       featured: true,
     },
@@ -773,7 +790,7 @@ const es: Dictionary = {
       group: "client",
       context: "Ecytel S.A.C. · 2026",
       description:
-        "Plataforma de Seguridad y Salud en el Trabajo — capacitaciones, evaluaciones con validación automática, seguimiento de cumplimiento y documentación de seguridad.",
+        "Plataforma interna donde los empleados de una empresa de telecomunicaciones ven guías y tutoriales de seguridad y rinden evaluaciones con corrección automática. También incluye seguimiento de cumplimiento y documentos de seguridad.",
       stack: ["Node.js", "Express", "Prisma", "PostgreSQL", "Next.js"],
       // Add this project’s own image or video when available.
     },
@@ -793,15 +810,6 @@ const es: Dictionary = {
       description:
         "Plataforma de gestión de pacientes con un módulo logístico para compra de equipos.",
       stack: ["Vue.js", "Express"],
-      // Add this project’s own image or video when available.
-    },
-    {
-      name: "Dellior",
-      group: "client",
-      context: "E-commerce de panadería · 2023",
-      description:
-        "E-commerce con catálogo completo de productos, precios y detalles — creado para establecer la presencia online de la panadería.",
-      stack: ["React", "Tailwind CSS"],
       // Add this project’s own image or video when available.
     },
   ],
